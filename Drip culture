@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drip Culture AI - AI-Powered Fashion</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; background: #000; color: white; }
+        
+        .header { padding: 20px; text-align: center; background: #111; }
+        .logo { font-size: 24px; font-weight: bold; color: #00ccff; }
+        
+        .hero { text-align: center; padding: 60px 20px; background: linear-gradient(45deg, #0066ff, #00ccff); }
+        .hero h1 { font-size: 48px; margin-bottom: 20px; }
+        .cta-button { background: #000; color: white; padding: 15px 30px; border: none; font-size: 18px; cursor: pointer; }
+        
+        .ai-tool { padding: 40px 20px; text-align: center; background: #111; }
+        .ai-input { width: 300px; padding: 15px; margin: 10px; border: 2px solid #00ccff; background: #222; color: white; }
+        
+        .qr-section { padding: 40px; text-align: center; background: #000; }
+        .qr-code { width: 150px; height: 150px; background: #fff; margin: 0 auto; display: flex; align-items: center; justify-content: center; }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <div class="header">
+        <div class="logo">DRIP CULTURE AI</div>
+    </div>
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <h1>AI-GENERATED STYLE</h1>
+        <p>Get instant outfit recommendations powered by AI</p>
+        <button class="cta-button">LAUNCH STYLE FORGE AI</button>
+    </div>
+
+    <!-- AI Tool -->
+    <div class="ai-tool">
+        <h2>STYLE FORGE AI</h2>
+        <input type="text" class="ai-input" placeholder="Describe your style (e.g., 'beach wedding outfit')">
+        <br>
+        <button class="cta-button">GENERATE OUTFIT</button>
+    </div>
+
+    <!-- QR Section -->
+    <div class="qr-section">
+        <h2>SCAN TO SHOP</h2>
+        <div class="qr-code">QR CODE</div>
+        <p>Scan our tags to shop instantly</p>
+    </div>
+
+    <script>
+        // Simple AI Tool Functionality
+        document.querySelector('.cta-button').addEventListener('click', function() {
+            const input = document.querySelector('.ai-input').value;
+            if(input) {
+                alert('AI is generating your outfit for: ' + input + '\n\n(Full AI integration coming soon!)');
+            }
+        });
+    </script>
+</body>
+</html>
